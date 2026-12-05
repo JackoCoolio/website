@@ -46,6 +46,9 @@
 
             cargoLock.lockFile = ./Cargo.lock;
 
+            nativeBuildInputs = [pkgs.pkg-config];
+            buildInputs = [pkgs.oniguruma];
+
             postInstall = ''
               cp -r ./public $out
             '';
